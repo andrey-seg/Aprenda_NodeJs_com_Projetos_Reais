@@ -1,0 +1,24 @@
+{
+  "name": "aprendendonodejscomprojetosreais",
+  "version": "1.0.0",
+  "description": "Este repositorio ira abrigar meu desenvolvimento ao longo do livro aprendendo nodeJs com projetos reais de jonathan wexler na editora O'REILLY",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andrey-seg/Aprenda_NodeJs_com_Projetos_Reais.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/andrey-seg/Aprenda_NodeJs_com_Projetos_Reais/issues"
+  },
+  "homepage": "https://github.com/andrey-seg/Aprenda_NodeJs_com_Projetos_Reais#readme",
+  "devDependencies": {
+    "tsup": "^9.0.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
+}
